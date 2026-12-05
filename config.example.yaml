@@ -1,0 +1,13 @@
+# Example configuration for takeover-vs-drop-log.
+# Copy this file to config.yaml and adjust the values.
+# Never put real identifiers, credentials, or personal data in here.
+
+# Path to the drop log file (one JSON observation per line).
+log_path: drops.jsonl
+
+# Seconds without a heartbeat before a drop counts as a missed heartbeat.
+heartbeat_timeout_seconds: 120
+
+# Seconds between the last user activity and the drop that still
+# counts as "user was active just before the drop".
+takeover_window_seconds: 30

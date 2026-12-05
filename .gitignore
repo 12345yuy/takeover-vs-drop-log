@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# The real drop log holds your own channel observations — never commit it.
+# Only drops.example.jsonl is tracked.
+drops.jsonl
+
+# Local config (copy from config.example.yaml)
+config.yaml
